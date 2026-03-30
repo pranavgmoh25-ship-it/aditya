@@ -1,0 +1,150 @@
+<html>
+<head>
+    <title>Flower Shop</title>
+</head>
+    <style>
+        body{
+            font-family: Arial;
+            margin:0;
+            padding:0;
+            background-color:#fdf6f0;
+        }
+
+        .header{
+            background-color:#ff4d6d;
+            color:white;
+            text-align:center;
+            padding:20px;
+            font-size:30px;
+        }
+
+        .menu{
+            background-color:#ff8fa3;
+            overflow:hidden;
+        }
+
+        .menu div{
+            float: left;
+            color:white;
+            padding:14px 20px;
+            cursor:pointer;
+        }
+
+        .menu div:hover{
+            background-color:#ff4d6d;
+        }
+
+        .container{
+            padding-left:16%;
+            display: flex;
+            text-align:center;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .flower{
+        
+            width:250px;
+            margin:15px;
+            background:white;
+            padding:10px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .flower img{
+            width:100%;
+            height:200px;
+            border-radius:10px;
+        }
+
+        .price{
+            color:green;
+            font-size:18px;
+            margin:10px 0;
+        }
+
+        button{
+            background-color:#ff4d6d;
+            color:white;
+            border:none;
+            padding:10px 15px;
+            border-radius:5px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background-color:#e63950;
+        }
+
+        .footer{
+            background-color:#333;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header">🌸 Online Flower Shop 🌸</div>
+
+<div class="menu">
+    <div>Home</div>
+    <div>Flowers</div>
+    <div>About</div>
+    <div>Contact</div>
+</div>
+
+<div class="container">
+
+    <div class="flower">
+        <img src="rose.jfif" alt="Rose">
+        <h3>Red Roses</h3>
+        <div class="price">₹299</div>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="flower">
+        <img src="tulip.jfif" alt="Tulip">
+        <h3>Tulips</h3>
+        <div class="price">₹399</div>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="flower">
+        <img src="lilly.jfif" alt="Lily">
+        <h3>Lilies</h3>
+        <div class="price">₹349</div>
+        <button>Buy Now</button>
+    </div>
+<div class="flower">
+        <img src="maria.jfif" alt="Mariagold">
+        <h3>Mariagold</h3>
+        <div class="price">₹349</div>
+        <button>Buy Now</button>
+    </div>
+<div class="flower">
+        <img src="orchid.jfif" alt="Orchid">
+        <h3>Orchid</h3>
+        <div class="price">₹349</div>
+        <button>Buy Now</button>
+    </div>
+<div class="flower">
+        <img src="jasmine.jfif" alt="Jasmine">
+        <h3>Jasmine</h3>
+        <div class="price">₹349</div>
+        <button>Buy Now</button>
+    </div>
+</div>
+
+<div class="footer">
+    © 2026 Flower Shop | Made by Aditya Lokhande
+</div>
+
+</body>
+</html>
